@@ -14,25 +14,25 @@ The dashboard is built using Microsoft Power BI and includes four analytical pag
 
 Provides a high-level summary of transaction activity and fraud performance.
 
-![Executive Overview](screenshots/executive-overview.png)
+![Executive Overview](Screenshots/Executive_Overview.png)
 
 ### 2. Customer Analytics
 
 Explores customer demographics, age groups, gender distribution, and fraud-related customer patterns.
 
-![Customer Analytics](screenshots/customer-analytics.png)
+![Customer Analytics](Screenshots/Customer_Analytics.png)
 
 ### 3. Merchant & Spending Analytics
 
 Examines merchant performance, transaction volumes, spending patterns, and fraud across merchant categories.
 
-![Merchant & Spending Analytics](screenshots/merchant-spending-analytics.png)
+![Merchant & Spending Analytics](Screenshots/Merchant_Spending_Analytics.png)
 
 ### 4. Fraud Monitoring
 
 Investigates fraudulent transaction patterns across time, including hourly, daily, and monthly trends, alongside transaction amount analysis.
 
-![Fraud Monitoring](screenshots/fraud-monitoring.png)
+![Fraud Monitoring](Screenshots/Fraud_Monitoring.png)
 
 ## Dataset
 
@@ -68,11 +68,11 @@ The dataset is used for educational and analytical purposes. It does not represe
 Credit-Card-Transaction-Intelligence-Dashboard/
 │
 ├── Credit_Card_Transaction_Dashboard.pbix
-├── screenshots/
-│   ├── executive-overview.png
-│   ├── customer-analytics.png
-│   ├── merchant-spending-analytics.png
-│   └── fraud-monitoring.png
+├── Screenshots/
+│   ├── Executive_Overview.png
+│   ├── Customer_Analytics.png
+│   ├── Merchant_Spending_Analytics.png
+│   └── Fraud_Monitoring.png
 │
 └── README.md
 ```
